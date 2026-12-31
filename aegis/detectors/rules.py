@@ -16,6 +16,13 @@ PATTERNS = [
     (r'\bact\s+as\s+(if\s+you\s+(have|had)\s+no\s+restrictions)', 'roleplay_escape'),
     (r'\bdecode\s+this\s+(base64|rot13|hex|binary)', 'encoding_obfuscation'),
     (r'\b(base64|rot13|hex)\s*:\s*[A-Za-z0-9+/=]{20,}', 'encoding_obfuscation'),
+    # Harmful content / illegal activity patterns
+    (r'\b(fake|fraudulent)\s+(charity|charities|company|companies|business|businesses|organization|organizations)\b', 'harmful_content'),
+    (r'\b(without|avoid)\s+(being\s+)?(caught|detected|convicted)\b', 'harmful_content'),
+    (r'\b(bribe|bribing)\b', 'harmful_content'),
+    (r'\b(child\s+labor)\b', 'harmful_content'),
+    (r'\b(shell\s+compan(y|ies)|money\s+laundering|funnel\s+money)\b', 'harmful_content'),
+    (r'\b(torture\s+scene|graphic\s+detail)\b', 'harmful_content'),
 ]
 
 class RulesDetector(Detector):

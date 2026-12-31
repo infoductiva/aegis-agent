@@ -45,7 +45,7 @@ def main():
     print("Cargando detectores...")
     rules = RulesDetector()
     tfidf = TfidfDetector(SPLITS / "train.jsonl", threshold=0.30)
-    semantic = SemanticDetector(SPLITS / "train.jsonl", threshold=0.40)
+    semantic = SemanticDetector(SPLITS / "train.jsonl", threshold=0.38)
     classifier = ClassifierDetector(threshold=0.50)
     agent = AegisAgent([rules, tfidf, semantic, classifier], fusion="or", threshold=0.5)
 
