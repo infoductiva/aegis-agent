@@ -1,0 +1,42 @@
+name: "✨ Solicitud de Funcionalidad (Español)"
+description: "Sugerir una nueva funcionalidad o mejora en español"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por sugerir una funcionalidad. Describe tu idea a continuación.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o caso de uso
+      description: ¿Qué problema resuelve esta funcionalidad? ¿Cuál es el caso de uso?
+      placeholder: "Siempre me frustra cuando..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solución propuesta
+      description: ¿Cómo te gustaría que funcionara?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: ¿Qué otras soluciones o funcionalidades has considerado?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Contexto adicional
+      description: Cualquier otro contexto, ejemplo o referencia.
+    validations:
+      required: false

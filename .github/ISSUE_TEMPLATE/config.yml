@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🌐 Documentación / Documentation"
+    url: "https://github.com/infoductiva/aegis-agent/blob/main/README.es.md"
+    about: "Consulta la documentación en español / Read the documentation in English"
