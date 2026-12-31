@@ -1,3 +1,5 @@
+**🌐 Language / Idioma:** **English** | [Español](README.es.md)
+
 # Aegis Agent
 
 **Defensive AI agent for detecting and responding to prompt injection and jailbreak attacks against LLM agents.**
@@ -35,7 +37,7 @@ and metrics.
 ## Status
 
 - [x] Scope definition (Paso 1)
-- [ ] Repository setup (Paso 2 — current)
+- [x] Repository setup (Paso 2 — current)
 - [ ] Dataset preparation (Paso 3)
 - [ ] Baseline defense implementation (Paso 4)
 - [ ] Evaluation and metrics (Paso 5)

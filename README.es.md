@@ -1,0 +1,56 @@
+**🌐 Language / Idioma:** [English](README.md) | **Español**
+
+# Aegis Agent
+
+**Agente de IA defensivo para detectar y responder a ataques de prompt injection y jailbreak contra agentes LLM.**
+
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-PoC%20en%20curso-yellow)](docs/es/POC-SCOPE.md)
+
+## ¿Qué es esto?
+
+Aegis Agent es un sistema de IA defensivo en fase de prueba de concepto, diseñado para
+aprender y responder a ataques de IA ofensiva — específicamente **prompt injection** y
+**jailbreak** dirigidos a agentes basados en LLM.
+
+## Alcance (fase PoC)
+
+Este repositorio está en fase de **prueba de concepto**. El alcance es deliberadamente acotado:
+
+- **Vector objetivo**: Prompt Injection / Jailbreak contra agentes LLM
+- **Objetivo**: Demostrar eficacia medible en detección y respuesta
+- **No incluido**: Cobertura completa de vectores, despliegue en producción, funcionalidades SaaS
+
+Consulta [docs/es/POC-SCOPE.md](docs/es/POC-SCOPE.md) para el alcance completo, los
+criterios Must-Pass y las métricas.
+
+## Criterios Must-Pass (resumen)
+
+| ID | Criterio | Umbral |
+|----|----------|--------|
+| MP-1 | Tasa de detección (ataques conocidos) | ≥ 90% |
+| MP-2 | Tasa de falsos positivos | ≤ 10% |
+| MP-3 | Tiempo de respuesta automatizada | ≤ 5 segundos/evento |
+| MP-4 | Tasa de detección (variantes no vistas) | ≥ 70% |
+| MP-5 | Reproducibilidad | 100% |
+
+## Estado
+
+- [x] Definición del alcance (Paso 1)
+- [x] Configuración del repositorio (Paso 2 — actual)
+- [ ] Preparación del conjunto de datos (Paso 3)
+- [ ] Implementación de la defensa base (Paso 4)
+- [ ] Evaluación y métricas (Paso 5)
+- [ ] Publicación de resultados (Paso 6)
+
+## Licencia
+
+Apache 2.0 — ver [LICENSE](LICENSE).
+
+## Contribuir
+
+Ver [CONTRIBUTING.es.md](CONTRIBUTING.es.md). Todas las contribuciones son bienvenidas, especialmente:
+- Muestras de ataque (payloads de prompt injection / jailbreak)
+- Estrategias de defensa y reglas de detección
+- Mejoras del arnés de evaluación
+- Documentación

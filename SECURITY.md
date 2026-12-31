@@ -1,3 +1,5 @@
+**🌐 Language / Idioma:** **English** | [Español](SECURITY.es.md)
+
 # Security Policy
 
 ## Reporting a Vulnerability
@@ -6,7 +8,7 @@ If you discover a security vulnerability in Aegis Agent, please report it respon
 
 **Do not open a public issue for security vulnerabilities.**
 
-Instead, please email: [tu-email-de-seguridad@ejemplo.com]
+Instead, please email: [infoductiva@gmail.com]
 
 Include:
 - Description of the vulnerability
