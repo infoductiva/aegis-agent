@@ -21,15 +21,14 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Data (large files)
-data/
-*.csv
-*.json
-*.jsonl
-
 # Logs
 *.log
 
 # Evaluation outputs
 reports/
 results/
+
+# Data: ignore everything except samples
+/data/raw/
+/data/processed/
+/data/splits/
