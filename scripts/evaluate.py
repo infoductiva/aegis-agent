@@ -43,7 +43,7 @@ def main():
     print("Cargando detectores...")
     rules = RulesDetector()
     tfidf = TfidfDetector(SPLITS / "train.jsonl", threshold=0.25)
-    agent = AegisAgent([rules, tfidf], threshold=0.5)
+    agent = AegisAgent([rules, tfidf], fusion="or", threshold=0.5)
 
     print("Evaluando splits...")
     results = {
