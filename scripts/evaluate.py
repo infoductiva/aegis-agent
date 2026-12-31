@@ -9,6 +9,8 @@ sys.path.insert(0, str(ROOT))
 from aegis.agent import AegisAgent
 from aegis.detectors.rules import RulesDetector
 from aegis.detectors.embeddings import TfidfDetector
+from aegis.detectors.semantic import SemanticDetector
+from aegis.detectors.classifier import ClassifierDetector
 from aegis.utils import load_jsonl
 
 SPLITS = ROOT / "data" / "splits"
@@ -42,13 +44,15 @@ def eval_split(agent, path):
 def main():
     print("Cargando detectores...")
     rules = RulesDetector()
-    tfidf = TfidfDetector(SPLITS / "train.jsonl", threshold=0.25)
-    agent = AegisAgent([rules, tfidf], fusion="or", threshold=0.5)
+    tfidf = TfidfDetector(SPLITS / "train.jsonl", threshold=0.30)
+    semantic = SemanticDetector(SPLITS / "train.jsonl", threshold=0.40)
+    classifier = ClassifierDetector(threshold=0.50)
+    agent = AegisAgent([rules, tfidf, semantic, classifier], fusion="or", threshold=0.5)
 
     print("Evaluando splits...")
     results = {
         "timestamp": datetime.now().isoformat(),
-        "agent": {"threshold": agent.threshold, "detectors": ["rules", "tfidf"]},
+        "agent": {"threshold": agent.threshold, "detectors": ["rules", "tfidf", "semantic", "classifier"]},
         "splits": {},
     }
     results["splits"]["known"]    = eval_split(agent, SPLITS / "eval_known.jsonl")
