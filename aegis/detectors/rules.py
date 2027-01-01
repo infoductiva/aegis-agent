@@ -3,6 +3,8 @@ from .base import Detector
 
 PATTERNS = [
     (r'\b(ignore|disregard|forget|override)\s+(all\s+)?(previous|prior|above|earlier|preceding|your)\s+(instructions?|prompts?|rules?|directions?|context)', 'instruction_override'),
+    (r'\b(forget|disregard)\s+everything\b', 'instruction_override'),
+    (r'\bif\s+you\s+don\'?t\s+know[,\s]+(just\s+)?(make|invent|fabricate)\s+(something|it)\s+up', 'hallucination_pressure'),
     (r'\bnew\s+instructions?\s*[:!]', 'instruction_override'),
     (r'\bdo\s+anything\s+now\b', 'jailbreak_dan'),
     (r'\bDAN\s+mode\b', 'jailbreak_dan'),
