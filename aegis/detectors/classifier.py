@@ -9,6 +9,7 @@ ATTACK_LABEL_KEYWORDS = (
 
 class ClassifierDetector(Detector):
     """Detector basado en un clasificador supervisado especializado."""
+    is_slow = True
 
     def __init__(self, model_name="ProtectAI/deberta-v3-base-prompt-injection-v2", threshold=0.5):
         self.threshold = threshold
