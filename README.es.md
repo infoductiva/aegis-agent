@@ -38,8 +38,8 @@ criterios Must-Pass y las métricas.
 
 - [x] Definición del alcance (Paso 1)
 - [x] Configuración del repositorio (Paso 2)
-- [x] Preparación del conjunto de datos (Paso 3 — actual)
-- [ ] Implementación de la defensa base (Paso 4)
+- [x] Preparación del conjunto de datos (Paso 3)
+- [x] Implementación de la defensa base (Paso 4) — **ALL MUST-PASS: True**
 - [ ] Evaluación y métricas (Paso 5)
 - [ ] Publicación de resultados (Paso 6)
 

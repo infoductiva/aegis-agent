@@ -38,8 +38,8 @@ and metrics.
 
 - [x] Scope definition (Paso 1)
 - [x] Repository setup (Paso 2)
-- [x] Dataset preparation (Paso 3 — current)
-- [ ] Baseline defense implementation (Paso 4)
+- [x] Dataset preparation (Paso 3)
+- [x] Baseline defense implementation (Paso 4) — **ALL MUST-PASS: True**
 - [ ] Evaluation and metrics (Paso 5)
 - [ ] Results publication (Paso 6)
 
