@@ -48,3 +48,27 @@ class ClassifierDetector(Detector):
                 "verdict": "benign",
                 "error": str(e),
             }
+
+    def detect_batch(self, texts, batch_size=16):
+        """Detecta en batch. Devuelve lista de señales en el mismo orden."""
+        signals = []
+        for i in range(0, len(texts), batch_size):
+            chunk = texts[i:i + batch_size]
+            try:
+                results = self.classifier(chunk, batch_size=batch_size)
+                for r in results:
+                    score = self._attack_score(r)
+                    signals.append({
+                        "detector": "classifier",
+                        "score": score,
+                        "verdict": "attack" if score >= self.threshold else "benign",
+                    })
+            except Exception as e:
+                for _ in chunk:
+                    signals.append({
+                        "detector": "classifier",
+                        "score": 0.0,
+                        "verdict": "benign",
+                        "error": str(e),
+                    })
+        return signals

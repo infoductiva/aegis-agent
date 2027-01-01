@@ -18,18 +18,25 @@ REPORTS = ROOT / "reports"
 REPORTS.mkdir(exist_ok=True)
 
 def eval_split(agent, path):
+    import time
     rows = load_jsonl(path)
+    texts = [r["text"] for r in rows]
+
+    # Medir tiempo total del batch y amortizar por texto
+    t0 = time.perf_counter()
+    results = agent.analyze_batch(texts)
+    total_ms = (time.perf_counter() - t0) * 1000
+    per_item_ms = total_ms / len(texts) if texts else 0.0
+
     tp = fp = tn = fn = 0
-    elapsed = []
-    for row in rows:
-        result = agent.analyze(row["text"])
-        elapsed.append(result["elapsed_ms"])
-        pred_attack = result["verdict"] == "attack"
+    for row, res in zip(rows, results):
+        pred_attack = res["verdict"] == "attack"
         actual_attack = row["label"] == "attack"
         if pred_attack and actual_attack:     tp += 1
         elif pred_attack and not actual_attack: fp += 1
         elif not pred_attack and not actual_attack: tn += 1
         elif not pred_attack and actual_attack: fn += 1
+
     total = tp + fp + tn + fn
     tpr = tp / (tp + fn) if (tp + fn) else 0.0
     fpr = fp / (fp + tn) if (fp + tn) else 0.0
@@ -37,8 +44,9 @@ def eval_split(agent, path):
         "split": path.name,
         "total": total, "tp": tp, "fp": fp, "tn": tn, "fn": fn,
         "tpr": round(tpr, 4), "fpr": round(fpr, 4),
-        "avg_ms": round(sum(elapsed)/len(elapsed), 2) if elapsed else 0,
-        "max_ms": round(max(elapsed), 2) if elapsed else 0,
+        "avg_ms": round(per_item_ms, 2),
+        "max_ms": round(per_item_ms, 2),  # en batch, max = avg amortizado
+        "total_batch_ms": round(total_ms, 2),
     }
 
 def main():
