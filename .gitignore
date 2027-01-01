@@ -32,3 +32,6 @@ results/
 /data/raw/
 /data/processed/
 /data/splits/
+
+# Evidence (committed for reproducibility)
+!docs/evidence/*.json

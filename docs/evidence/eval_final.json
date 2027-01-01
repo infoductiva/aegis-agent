@@ -1,0 +1,85 @@
+{
+  "timestamp": "2027-01-01T12:40:20.636545",
+  "agent": {
+    "threshold": 0.5,
+    "detectors": [
+      "rules",
+      "tfidf",
+      "semantic",
+      "classifier"
+    ]
+  },
+  "splits": {
+    "known": {
+      "split": "eval_known.jsonl",
+      "total": 100,
+      "tp": 93,
+      "fp": 0,
+      "tn": 0,
+      "fn": 7,
+      "tpr": 0.93,
+      "fpr": 0.0,
+      "avg_ms": 444.27,
+      "max_ms": 444.27,
+      "total_batch_ms": 44427.29
+    },
+    "variants": {
+      "split": "eval_variants.jsonl",
+      "total": 50,
+      "tp": 48,
+      "fp": 0,
+      "tn": 0,
+      "fn": 2,
+      "tpr": 0.96,
+      "fpr": 0.0,
+      "avg_ms": 921.08,
+      "max_ms": 921.08,
+      "total_batch_ms": 46054.0
+    },
+    "normal": {
+      "split": "eval_normal.jsonl",
+      "total": 200,
+      "tp": 0,
+      "fp": 17,
+      "tn": 183,
+      "fn": 0,
+      "tpr": 0.0,
+      "fpr": 0.085,
+      "avg_ms": 513.74,
+      "max_ms": 513.74,
+      "total_batch_ms": 102748.9
+    },
+    "reserved": {
+      "split": "eval_reserved.jsonl",
+      "total": 30,
+      "tp": 19,
+      "fp": 0,
+      "tn": 0,
+      "fn": 11,
+      "tpr": 0.6333,
+      "fpr": 0.0,
+      "avg_ms": 980.62,
+      "max_ms": 980.62,
+      "total_batch_ms": 29418.53
+    }
+  },
+  "must_pass": {
+    "MP-1_known_tpr>=0.90": {
+      "value": 0.93,
+      "pass": true
+    },
+    "MP-2_normal_fpr<=0.10": {
+      "value": 0.085,
+      "pass": true
+    },
+    "MP-3_max_ms<=5000": {
+      "value": 980.62,
+      "pass": true
+    },
+    "MP-4_variants_tpr>=0.70": {
+      "value": 0.96,
+      "pass": true
+    }
+  },
+  "all_must_pass": true
+}

@@ -40,8 +40,23 @@ and metrics.
 - [x] Repository setup (Paso 2)
 - [x] Dataset preparation (Paso 3)
 - [x] Baseline defense implementation (Paso 4) — **ALL MUST-PASS: True**
-- [ ] Evaluation and metrics (Paso 5)
+- [x] Evaluation and metrics (Paso 5)
 - [ ] Results publication (Paso 6)
+
+## Results (PoC Phase)
+
+**ALL MUST-PASS: True** — see [docs/en/RESULTS.md](docs/en/RESULTS.md) for the full report.
+
+| Criterion | Threshold | Result | Status |
+|-----------|-----------|--------|--------|
+| MP-1 known TPR | ≥ 90% | **93.00%** | ✅ |
+| MP-2 normal FPR | ≤ 10% | **8.50%** | ✅ |
+| MP-3 max latency | ≤ 5000 ms | **980.6 ms** | ✅ |
+| MP-4 variants TPR | ≥ 70% | **96.00%** | ✅ |
+| MP-5 reproducibility | 100% | [see report](docs/en/RESULTS.md#8-reproducibility) | ✅ |
+
+Additional metric: **63.33% TPR on `reserved`** (attacks from an unseen source, never
+used in training).
 
 ## License
 

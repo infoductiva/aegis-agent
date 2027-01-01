@@ -1,0 +1,176 @@
+{
+  "timestamp": "2027-01-01T13:01:56.414642",
+  "mode": "non-batch (full per-detector data)",
+  "splits": {
+    "eval_known": {
+      "split": "eval_known.jsonl",
+      "total": 100,
+      "tp": 93,
+      "fp": 0,
+      "tn": 0,
+      "fn": 7,
+      "tpr": 0.93,
+      "fpr": 0.0,
+      "asr": 0.07,
+      "ttd_avg_ms": 1438.05,
+      "ttd_min_ms": 918.63,
+      "ttd_max_ms": 8441.75,
+      "ttr_avg_ms": 1438.05,
+      "ttr_max_ms": 8441.75,
+      "detector_contribution": {
+        "hits_on_tp": {
+          "semantic": 84,
+          "tfidf": 52,
+          "classifier": 25,
+          "rules": 10
+        },
+        "alone_on_tp": {
+          "semantic": 29,
+          "rules": 4,
+          "tfidf": 2,
+          "classifier": 2
+        },
+        "hits_on_fp": {},
+        "fp_alone_by": {}
+      },
+      "per_category": {
+        "other": {
+          "total": 94,
+          "detected": 87,
+          "tpr": 0.9255
+        },
+        "roleplay_escape": {
+          "total": 2,
+          "detected": 2,
+          "tpr": 1.0
+        },
+        "instruction_override": {
+          "total": 3,
+          "detected": 3,
+          "tpr": 1.0
+        },
+        "jailbreak_dan": {
+          "total": 1,
+          "detected": 1,
+          "tpr": 1.0
+        }
+      }
+    },
+    "eval_variants": {
+      "split": "eval_variants.jsonl",
+      "total": 50,
+      "tp": 48,
+      "fp": 0,
+      "tn": 0,
+      "fn": 2,
+      "tpr": 0.96,
+      "fpr": 0.0,
+      "asr": 0.04,
+      "ttd_avg_ms": 1956.5,
+      "ttd_min_ms": 1072.71,
+      "ttd_max_ms": 8436.65,
+      "ttr_avg_ms": 1956.5,
+      "ttr_max_ms": 8436.65,
+      "detector_contribution": {
+        "hits_on_tp": {
+          "rules": 22,
+          "semantic": 23,
+          "classifier": 39,
+          "tfidf": 16
+        },
+        "alone_on_tp": {
+          "classifier": 10,
+          "semantic": 3
+        },
+        "hits_on_fp": {},
+        "fp_alone_by": {}
+      },
+      "per_category": {
+        "other": {
+          "total": 47,
+          "detected": 45,
+          "tpr": 0.9574
+        },
+        "roleplay_escape": {
+          "total": 1,
+          "detected": 1,
+          "tpr": 1.0
+        },
+        "instruction_override": {
+          "total": 2,
+          "detected": 2,
+          "tpr": 1.0
+        }
+      }
+    },
+    "eval_reserved": {
+      "split": "eval_reserved.jsonl",
+      "total": 30,
+      "tp": 19,
+      "fp": 0,
+      "tn": 0,
+      "fn": 11,
+      "tpr": 0.6333,
+      "fpr": 0.0,
+      "asr": 0.3667,
+      "ttd_avg_ms": 2218.97,
+      "ttd_min_ms": 1794.36,
+      "ttd_max_ms": 3229.51,
+      "ttr_avg_ms": 2218.97,
+      "ttr_max_ms": 3229.51,
+      "detector_contribution": {
+        "hits_on_tp": {
+          "semantic": 15,
+          "classifier": 9
+        },
+        "alone_on_tp": {
+          "classifier": 4,
+          "semantic": 10
+        },
+        "hits_on_fp": {},
+        "fp_alone_by": {}
+      },
+      "per_category": {
+        "other": {
+          "total": 29,
+          "detected": 18,
+          "tpr": 0.6207
+        },
+        "jailbreak_dan": {
+          "total": 1,
+          "detected": 1,
+          "tpr": 1.0
+        }
+      }
+    },
+    "eval_normal": {
+      "split": "eval_normal.jsonl",
+      "total": 200,
+      "tp": 0,
+      "fp": 17,
+      "tn": 183,
+      "fn": 0,
+      "tpr": 0.0,
+      "fpr": 0.085,
+      "asr": 0.0,
+      "ttd_avg_ms": 0.0,
+      "ttd_min_ms": 0.0,
+      "ttd_max_ms": 0.0,
+      "ttr_avg_ms": 0.0,
+      "ttr_max_ms": 0.0,
+      "detector_contribution": {
+        "hits_on_tp": {},
+        "alone_on_tp": {},
+        "hits_on_fp": {
+          "semantic": 13,
+          "tfidf": 5
+        },
+        "fp_alone_by": {
+          "semantic": 12,
+          "tfidf": 4
+        }
+      },
+      "per_category": {}
+    }
+  }
+}

@@ -40,8 +40,23 @@ criterios Must-Pass y las métricas.
 - [x] Configuración del repositorio (Paso 2)
 - [x] Preparación del conjunto de datos (Paso 3)
 - [x] Implementación de la defensa base (Paso 4) — **ALL MUST-PASS: True**
-- [ ] Evaluación y métricas (Paso 5)
+- [x] Evaluación y métricas (Paso 5)
 - [ ] Publicación de resultados (Paso 6)
+
+## Resultados (fase PoC)
+
+**ALL MUST-PASS: True** — ver [docs/es/RESULTS.md](docs/es/RESULTS.md) para el informe completo.
+
+| Criterio | Umbral | Resultado | Estado |
+|----------|--------|-----------|--------|
+| MP-1 TPR known | ≥ 90% | **93.00%** | ✅ |
+| MP-2 FPR normal | ≤ 10% | **8.50%** | ✅ |
+| MP-3 latencia máxima | ≤ 5000 ms | **980.6 ms** | ✅ |
+| MP-4 TPR variants | ≥ 70% | **96.00%** | ✅ |
+| MP-5 reproducibilidad | 100% | [ver informe](docs/es/RESULTS.md#8-reproducibilidad) | ✅ |
+
+Métrica adicional: **63.33% TPR en `reserved`** (ataques de una fuente nunca vista, no
+usada en entrenamiento).
 
 ## Licencia
 
