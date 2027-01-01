@@ -294,4 +294,4 @@ If you cite this work in a publication:
 ---
 
 ## 12. License
-Apache 2.0. See [`LICENSE`](../LICENSE).
+Apache 2.0. See [`LICENSE`](../../LICENSE).

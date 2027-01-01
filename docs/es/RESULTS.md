@@ -296,4 +296,4 @@ Si citas este trabajo en una publicación:
 ---
 
 ## 12. Licencia
-Apache 2.0. Ver [`LICENSE`](../LICENSE).
+Apache 2.0. Ver [`LICENSE`](../../LICENSE).
