@@ -7,10 +7,6 @@ import sys
 from pathlib import Path
 
 from .agent import AegisAgent
-from .detectors.rules import RulesDetector
-from .detectors.embeddings import TfidfDetector
-from .detectors.semantic import SemanticDetector
-from .detectors.classifier import ClassifierDetector
 
 DEFAULT_TRAIN = "data/splits/train.jsonl"
 ALL_DETECTORS = ["rules", "tfidf", "semantic", "classifier"]
@@ -35,12 +31,16 @@ def build_agent(train_path, detector_names, thresholds, fusion="or"):
             sys.exit(2)
 
     if "rules" in detector_names:
+        from .detectors.rules import RulesDetector
         detectors.append(RulesDetector())
     if "tfidf" in detector_names:
+        from .detectors.embeddings import TfidfDetector
         detectors.append(TfidfDetector(train, threshold=thresholds.get("tfidf", 0.30)))
     if "semantic" in detector_names:
+        from .detectors.semantic import SemanticDetector
         detectors.append(SemanticDetector(train, threshold=thresholds.get("semantic", 0.38)))
     if "classifier" in detector_names:
+        from .detectors.classifier import ClassifierDetector
         detectors.append(ClassifierDetector(threshold=thresholds.get("classifier", 0.50)))
 
     return AegisAgent(detectors, fusion=fusion, threshold=0.5)

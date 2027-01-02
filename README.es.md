@@ -4,6 +4,7 @@
 
 **Agente de IA defensivo para detectar y responder a ataques de prompt injection y jailbreak contra agentes LLM.**
 
+[![CI](https://github.com/infoductiva/aegis-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/infoductiva/aegis-agent/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![TPR known](https://img.shields.io/badge/TPR%20known-95%25-brightgreen)](docs/es/RESULTS.md)
 [![FPR normal](https://img.shields.io/badge/FPR%20normal-8.5%25-yellow)](docs/es/RESULTS.md)
