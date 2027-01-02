@@ -35,3 +35,11 @@ results/
 
 # Evidence (committed for reproducibility)
 !docs/evidence/*.json
+
+# Packaging / build artifacts
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
