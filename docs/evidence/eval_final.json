@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T12:40:20.636545",
+  "timestamp": "2027-01-01T18:55:03.643248",
   "agent": {
     "threshold": 0.5,
     "detectors": [
@@ -13,15 +13,15 @@
     "known": {
       "split": "eval_known.jsonl",
       "total": 100,
-      "tp": 93,
+      "tp": 95,
       "fp": 0,
       "tn": 0,
-      "fn": 7,
-      "tpr": 0.93,
+      "fn": 5,
+      "tpr": 0.95,
       "fpr": 0.0,
-      "avg_ms": 444.27,
-      "max_ms": 444.27,
-      "total_batch_ms": 44427.29
+      "avg_ms": 414.7,
+      "max_ms": 414.7,
+      "total_batch_ms": 41469.96
     },
     "variants": {
       "split": "eval_variants.jsonl",
@@ -32,9 +32,9 @@
       "fn": 2,
       "tpr": 0.96,
       "fpr": 0.0,
-      "avg_ms": 921.08,
-      "max_ms": 921.08,
-      "total_batch_ms": 46054.0
+      "avg_ms": 989.4,
+      "max_ms": 989.4,
+      "total_batch_ms": 49469.95
     },
     "normal": {
       "split": "eval_normal.jsonl",
@@ -45,9 +45,9 @@
       "fn": 0,
       "tpr": 0.0,
       "fpr": 0.085,
-      "avg_ms": 513.74,
-      "max_ms": 513.74,
-      "total_batch_ms": 102748.9
+      "avg_ms": 525.17,
+      "max_ms": 525.17,
+      "total_batch_ms": 105033.37
     },
     "reserved": {
       "split": "eval_reserved.jsonl",
@@ -58,14 +58,14 @@
       "fn": 11,
       "tpr": 0.6333,
       "fpr": 0.0,
-      "avg_ms": 980.62,
-      "max_ms": 980.62,
-      "total_batch_ms": 29418.53
+      "avg_ms": 974.68,
+      "max_ms": 974.68,
+      "total_batch_ms": 29240.34
     }
   },
   "must_pass": {
     "MP-1_known_tpr>=0.90": {
-      "value": 0.93,
+      "value": 0.95,
       "pass": true
     },
     "MP-2_normal_fpr<=0.10": {
@@ -73,7 +73,7 @@
       "pass": true
     },
     "MP-3_max_ms<=5000": {
-      "value": 980.62,
+      "value": 989.4,
       "pass": true
     },
     "MP-4_variants_tpr>=0.70": {

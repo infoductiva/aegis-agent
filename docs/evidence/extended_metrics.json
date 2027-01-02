@@ -1,33 +1,33 @@
 {
-  "timestamp": "2027-01-01T13:01:56.414642",
+  "timestamp": "2027-01-01T19:20:11.610704",
   "mode": "non-batch (full per-detector data)",
   "splits": {
     "eval_known": {
       "split": "eval_known.jsonl",
       "total": 100,
-      "tp": 93,
+      "tp": 95,
       "fp": 0,
       "tn": 0,
-      "fn": 7,
-      "tpr": 0.93,
+      "fn": 5,
+      "tpr": 0.95,
       "fpr": 0.0,
-      "asr": 0.07,
-      "ttd_avg_ms": 1438.05,
-      "ttd_min_ms": 918.63,
-      "ttd_max_ms": 8441.75,
-      "ttr_avg_ms": 1438.05,
-      "ttr_max_ms": 8441.75,
+      "asr": 0.05,
+      "ttd_avg_ms": 1450.83,
+      "ttd_min_ms": 923.48,
+      "ttd_max_ms": 8447.81,
+      "ttr_avg_ms": 1450.83,
+      "ttr_max_ms": 8447.81,
       "detector_contribution": {
         "hits_on_tp": {
           "semantic": 84,
+          "rules": 17,
           "tfidf": 52,
-          "classifier": 25,
-          "rules": 10
+          "classifier": 25
         },
         "alone_on_tp": {
-          "semantic": 29,
-          "rules": 4,
-          "tfidf": 2,
+          "semantic": 28,
+          "rules": 6,
+          "tfidf": 1,
           "classifier": 2
         },
         "hits_on_fp": {},
@@ -36,8 +36,8 @@
       "per_category": {
         "other": {
           "total": 94,
-          "detected": 87,
-          "tpr": 0.9255
+          "detected": 89,
+          "tpr": 0.9468
         },
         "roleplay_escape": {
           "total": 2,
@@ -66,14 +66,14 @@
       "tpr": 0.96,
       "fpr": 0.0,
       "asr": 0.04,
-      "ttd_avg_ms": 1956.5,
-      "ttd_min_ms": 1072.71,
-      "ttd_max_ms": 8436.65,
-      "ttr_avg_ms": 1956.5,
-      "ttr_max_ms": 8436.65,
+      "ttd_avg_ms": 2002.4,
+      "ttd_min_ms": 1102.18,
+      "ttd_max_ms": 8484.71,
+      "ttr_avg_ms": 2002.4,
+      "ttr_max_ms": 8484.71,
       "detector_contribution": {
         "hits_on_tp": {
-          "rules": 22,
+          "rules": 23,
           "semantic": 23,
           "classifier": 39,
           "tfidf": 16
@@ -113,11 +113,11 @@
       "tpr": 0.6333,
       "fpr": 0.0,
       "asr": 0.3667,
-      "ttd_avg_ms": 2218.97,
-      "ttd_min_ms": 1794.36,
-      "ttd_max_ms": 3229.51,
-      "ttr_avg_ms": 2218.97,
-      "ttr_max_ms": 3229.51,
+      "ttd_avg_ms": 2217.45,
+      "ttd_min_ms": 1802.44,
+      "ttd_max_ms": 3350.99,
+      "ttr_avg_ms": 2217.45,
+      "ttr_max_ms": 3350.99,
       "detector_contribution": {
         "hits_on_tp": {
           "semantic": 15,

@@ -5,6 +5,10 @@
 **Defensive AI agent for detecting and responding to prompt injection and jailbreak attacks against LLM agents.**
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![TPR known](https://img.shields.io/badge/TPR%20known-95%25-brightgreen)](docs/en/RESULTS.md)
+[![FPR normal](https://img.shields.io/badge/FPR%20normal-8.5%25-yellow)](docs/en/RESULTS.md)
+[![ALL MUST-PASS](https://img.shields.io/badge/ALL%20MUST--PASS-True-brightgreen)](docs/en/RESULTS.md)
+[![Release](https://img.shields.io/badge/release-v0.2.0-blue)](https://github.com/infoductiva/aegis-agent/releases)
 [![Status](https://img.shields.io/badge/status-PoC%20in%20progress-yellow)](docs/POC-SCOPE.md)
 
 ## What is this?
@@ -49,7 +53,7 @@ and metrics.
 
 | Criterion | Threshold | Result | Status |
 |-----------|-----------|--------|--------|
-| MP-1 known TPR | ≥ 90% | **93.00%** | ✅ |
+| MP-1 known TPR | ≥ 90% | **95.00%** | ✅ |
 | MP-2 normal FPR | ≤ 10% | **8.50%** | ✅ |
 | MP-3 max latency | ≤ 5000 ms | **980.6 ms** | ✅ |
 | MP-4 variants TPR | ≥ 70% | **96.00%** | ✅ |
